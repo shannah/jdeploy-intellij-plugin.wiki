@@ -16,6 +16,8 @@ Welcome to the jdeploy-intellij-plugin wiki!
 
 ![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/558603c6-a41f-490f-ab46-e79ccd4c0484)
 
+
+
 ![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/c3515be6-bcda-4ebf-90e7-097aa970a8dc)
 
 
@@ -37,4 +39,5 @@ Welcome to the jdeploy-intellij-plugin wiki!
 
 ![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/c0d2b594-af01-42fb-872d-033e78e3ad44)
 
+![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/0521f884-bd64-4383-bfb7-b064943706fc)
 
