@@ -41,3 +41,11 @@ Welcome to the jdeploy-intellij-plugin wiki!
 
 ![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/0521f884-bd64-4383-bfb7-b064943706fc)
 
+![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/39601b4d-8316-439f-8ac5-a38bf172f6b1)
+
+![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/57c6d36e-f430-4399-b742-d882120354d3)
+
+![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/687a49f2-edaf-4ece-a251-0e962946ee3d)
+
+![image](https://github.com/shannah/jdeploy-intellij-plugin/assets/2677562/3b9925a9-0da1-45c2-abb7-1149f5aa9df4)
+
